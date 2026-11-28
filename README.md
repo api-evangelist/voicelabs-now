@@ -64,29 +64,32 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VoiceLabs provides a hosted, in‑browser AI voice studio that offers realistic text‑to‑speech and voice cloning. Users can generate speech with multiple engines, clone voices instantly, and stream audio directly from cloud GPUs without installing software. The platform includes free usage limits, a Pro subscription, and tools for responsible AI use, supporting developers to integrate voice capabilities via a web API.
+VoiceLabs provides a browser‑based AI voice studio offering realistic text‑to‑speech and instant voice cloning. Users can generate high‑quality speech with multiple engines, start for free with 30 minutes per month, and upgrade to paid plans for higher limits. The platform runs on GPU‑accelerated inference and streams results directly to the browser, eliminating server‑side processing.
 
-**Areas:** Voice · Text-to-Speech · Voice Cloning · AI · SaaS
+**Areas:** Text-to-speech · Voice Cloning · AI Studio · Browser-based · Cloud GPU · Synthetic Audio · API
 
 ## VoiceLabs on APIs.io
 
 Everything profiled for VoiceLabs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/voicelabs-now/](https://apis.io/providers/voicelabs-now/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (1)
 
-- [VoiceLabs Generation API](https://apis.io/apis/voicelabs-now/voicelabs-now-generation-api/) — Create speech and transcribe audio.
-- [VoiceLabs Voice cloning API](https://apis.io/apis/voicelabs-now/voicelabs-now-voice-cloning-api/) — Create a cloned voice from a recording. Requires the `voice:clone` scope.
-- [VoiceLabs Voices & history API](https://apis.io/apis/voicelabs-now/voicelabs-now-voices-history-api/) — Read the voices, captures, and generations on an account.
+- [VoiceLabs API](https://apis.io/apis/voicelabs-now/voicelabs-now-api/) — VoiceLabs API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-28); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Agentic access (1)
+#### JSON Schema (6)
 
-Which operations an agent can call, which act, and which need a human in the loop.
+The data models the API reads and writes.
 
-- [VoiceLabs Agentic Access](https://apis.io/agentic-access/voicelabs-now/voicelabs-now-agentic-access/)
+- [PostApiToolsSpeechTimeResponse](https://apis.io/schemas/voicelabs-now/voicelabs-now-post-api-tools-speech-time-response/)
+- [PostApiToolsSrtToVttRequest](https://apis.io/schemas/voicelabs-now/voicelabs-now-post-api-tools-srt-to-vtt-request/)
+- [PostApiToolsSrtToVttResponse](https://apis.io/schemas/voicelabs-now/voicelabs-now-post-api-tools-srt-to-vtt-response/)
+- [PostApiToolsSsmlValidatorResponse](https://apis.io/schemas/voicelabs-now/voicelabs-now-post-api-tools-ssml-validator-response/)
+- [PostV1AudioSpeechRequest](https://apis.io/schemas/voicelabs-now/voicelabs-now-post-v1-audio-speech-request/)
+- [PostV1VoicesCloneResponse](https://apis.io/schemas/voicelabs-now/voicelabs-now-post-v1-voices-clone-response/)
 
 #### JSON-LD (1)
 
@@ -108,12 +111,6 @@ Authentication, trust centre, and vulnerability disclosure.
 - [VoiceLabs Domain Security](https://apis.io/security/voicelabs-now/voicelabs-now-domain-security/)
 - [VoiceLabs Vulnerability Disclosure](https://apis.io/security/voicelabs-now/voicelabs-now-vulnerability-disclosure/)
 
-#### OAuth scopes (1)
-
-The permissions the API asks for.
-
-- [VoiceLabs Scopes](https://apis.io/scopes/voicelabs-now/voicelabs-now-scopes/)
-
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
@@ -125,7 +122,7 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://voicelabs.now/)
-- [Documentation](https://voicelabs.now/docs)
+- [Documentation](https://docs.voicelabs.now/)
 - [Getting started](https://voicelabs.now/docs/getting-started)
 - [API reference](https://voicelabs.now/docs/api-reference)
 - [Pricing](https://voicelabs.now/pricing)
@@ -137,45 +134,49 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.4** — strong · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 60.9** — strong · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 53.8 |
+| Discoverability | 83.9 |
+| Contract quality | 62.1 |
 | Contract governance | 79.1 |
-| Operational transparency | 42.1 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 73.2 |
+| Access clarity | 59.1 |
 
-**Agent readiness 57.0** — agent-ready (gated down from agent-native)
+**Agent readiness 39.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | verified |
-| Error Semantics | derived (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
 | OpenAPI Examples | — |
-| Rate Limit Signal | verified |
+| Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | partial |
+| Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 36.0** — AI & Biometrics
+**Regulatory alignment 29.2** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/voicelabs-now/](https://apis.io/providers/voicelabs-now/).
 
