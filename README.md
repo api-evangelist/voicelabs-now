@@ -1,4 +1,4 @@
-# voicelabs-now
+# VoiceLabs
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-voicelabs-now is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://voicelabs.now/
+VoiceLabs provides a hosted, in‑browser AI voice studio that offers realistic text‑to‑speech and voice cloning. Users can generate speech with multiple engines, clone voices instantly, and stream audio directly from cloud GPUs without installing software. The platform includes free usage limits, a Pro subscription, and tools for responsible AI use, supporting developers to integrate voice capabilities via a web API.
+
+**Areas:** Voice · Text-to-Speech · Voice Cloning · AI · SaaS
+
+## VoiceLabs on APIs.io
+
+Everything profiled for VoiceLabs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/voicelabs-now/](https://apis.io/providers/voicelabs-now/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [VoiceLabs Generation API](https://apis.io/apis/voicelabs-now/voicelabs-now-generation-api/) — Create speech and transcribe audio.
+- [VoiceLabs Voice cloning API](https://apis.io/apis/voicelabs-now/voicelabs-now-voice-cloning-api/) — Create a cloned voice from a recording. Requires the `voice:clone` scope.
+- [VoiceLabs Voices & history API](https://apis.io/apis/voicelabs-now/voicelabs-now-voices-history-api/) — Read the voices, captures, and generations on an account.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VoiceLabs Agentic Access](https://apis.io/agentic-access/voicelabs-now/voicelabs-now-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Voicelabs Now Context](https://apis.io/jsonld/voicelabs-now/voicelabs-now-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VoiceLabs API Rules](https://apis.io/rules/voicelabs-now/voicelabs-now-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VoiceLabs Authentication](https://apis.io/security/voicelabs-now/voicelabs-now-authentication/)
+- [VoiceLabs Domain Security](https://apis.io/security/voicelabs-now/voicelabs-now-domain-security/)
+- [VoiceLabs Vulnerability Disclosure](https://apis.io/security/voicelabs-now/voicelabs-now-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [VoiceLabs Scopes](https://apis.io/scopes/voicelabs-now/voicelabs-now-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VoiceLabs Plans Pricing](https://apis.io/plans/voicelabs-now/voicelabs-now-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://voicelabs.now/)
+- [Documentation](https://voicelabs.now/docs)
+- [Getting started](https://voicelabs.now/docs/getting-started)
+- [API reference](https://voicelabs.now/docs/api-reference)
+- [Pricing](https://voicelabs.now/pricing)
+- [Support](https://voicelabs.now/support)
+- [Changelog](https://voicelabs.now/changelog)
+- [Terms of service](https://voicelabs.now/terms)
+- [Privacy policy](https://voicelabs.now/privacy)
+- [Status](https://status.voicelabs.now/)
+
+## API Evangelist rating
+
+**Kin Score 61.4** — strong · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 53.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.1 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 73.2 |
+
+**Agent readiness 57.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 36.0** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/voicelabs-now/](https://apis.io/providers/voicelabs-now/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VoiceLabs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/voicelabs-now/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
